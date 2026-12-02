@@ -1,12 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img alt="Vibe 剪辑入门" src="assets/banner-light.png" width="100%">
-</picture>
-
-<br>
 
 <h1>Vibe 剪辑入门</h1>
 
